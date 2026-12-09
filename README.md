@@ -10,8 +10,18 @@ concept, and the parts are wired together so you can see how the concepts **comb
 
 ## How to run
 1. Open the `AndroidConceptsDemo` folder in **Android Studio** (Koala or newer).
-2. Let Gradle sync (Android Studio will generate the Gradle wrapper jar if it is missing).
+2. Let Gradle sync (the Gradle wrapper is included).
 3. Run on an emulator or device with Android 7.0 (API 24) or newer.
+
+Command line: `./gradlew assembleDebug`, and with an emulator running,
+`./gradlew connectedDebugAndroidTest` (4 Espresso UI tests).
+
+## Screenshots: real app on an Android emulator
+Captured by the Espresso UI tests (`app/src/androidTest/.../AppFlowTest.kt`) on an Android 10 emulator in CI.
+
+| Task added (Room → RecyclerView) | Back from DetailActivity | Form validation | Name from SharedPreferences |
+|---|---|---|---|
+| ![](docs/screenshots/01_task_list.png) | ![](docs/screenshots/02_back_on_list.png) | ![](docs/screenshots/03_validation.png) | ![](docs/screenshots/04_greeting.png) |
 
 ## Individual concepts → where to find them
 

@@ -197,7 +197,14 @@ and install it on an Android 7.0+ phone.
   (`.github/workflows/android-build.yml`) builds the debug APK on every push to `main`
   (first successful build: `BUILD SUCCESSFUL in 1m 27s`) and publishes it under
   [Releases → latest](https://github.com/sanskritikumari/Androidtrainningassingment1/releases/latest).
-  The tests in section 9 still need to be run by hand on a device or emulator.
+- **Emulator UI tests:** 4 Espresso tests (`app/src/androidTest/.../AppFlowTest.kt`) run the
+  real app on an Android 10 emulator in CI on every push, and **all pass**: adding a task
+  (Fragment → ViewModel → Room → RecyclerView), opening DetailActivity through an explicit Intent
+  and returning, rejecting an empty title, and the Settings name appearing in the toolbar through
+  SharedPreferences and `onResume`. Screenshots are in `docs/screenshots/`.
+- Checklist items not covered by those tests (Sync service and notification, WorkManager reminder,
+  airplane-mode receiver, share sheet, swipe/undo) should still be checked by hand on a phone.
+- The Gradle wrapper (`gradlew`, Gradle 8.7) is included.
 - "Sync" is simulated with a 2-second delay; there is no real server.
 - The Room schema is version 1 with no migrations.
 - There are no automated unit or instrumented tests yet.
