@@ -164,6 +164,12 @@ AndroidConceptsDemo/
 
 ## 8. How to build and run
 
+**Quickest:** download `AndroidConceptsDemo-debug.apk` from the repository's
+[latest release](https://github.com/sanskritikumari/Androidtrainningassingment1/releases/latest)
+and install it on an Android 7.0+ phone.
+
+**From source:**
+
 1. Clone the repository and open the folder in Android Studio (Koala or newer).
 2. Let Gradle sync. Android Studio supplies the Gradle wrapper jar if it is missing.
 3. Run on an emulator or device with Android 7.0 (API 24) or newer.
@@ -187,9 +193,11 @@ AndroidConceptsDemo/
 
 ## 10. Limitations and status
 
-- The project was written without a local Android SDK, so it has **not yet been compiled or run**.
-  The first Gradle sync in Android Studio may flag small issues such as dependency version
-  alignment.
+- **Build status:** the project compiles successfully. A GitHub Actions workflow
+  (`.github/workflows/android-build.yml`) builds the debug APK on every push to `main`
+  (first successful build: `BUILD SUCCESSFUL in 1m 27s`) and publishes it under
+  [Releases → latest](https://github.com/sanskritikumari/Androidtrainningassingment1/releases/latest).
+  The tests in section 9 still need to be run by hand on a device or emulator.
 - "Sync" is simulated with a 2-second delay; there is no real server.
 - The Room schema is version 1 with no migrations.
 - There are no automated unit or instrumented tests yet.

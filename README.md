@@ -3,7 +3,10 @@
 A small **Task Manager** app in Kotlin where each part demonstrates one core Android
 concept, and the parts are wired together so you can see how the concepts **combine**.
 
+[![Android build](https://github.com/sanskritikumari/Androidtrainningassingment1/actions/workflows/android-build.yml/badge.svg)](https://github.com/sanskritikumari/Androidtrainningassingment1/actions/workflows/android-build.yml)
+
 📄 **Full project report:** [REPORT.md](REPORT.md)
+📱 **Download the APK:** [latest release](https://github.com/sanskritikumari/Androidtrainningassingment1/releases/latest), built automatically by GitHub Actions on every push to `main`.
 
 ## How to run
 1. Open the `AndroidConceptsDemo` folder in **Android Studio** (Koala or newer).
