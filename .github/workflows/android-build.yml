@@ -18,8 +18,7 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # ubuntu-latest runners ship with the Android SDK preinstalled (ANDROID_HOME)
 
       - name: Set up Gradle 8.7
         uses: gradle/actions/setup-gradle@v4
